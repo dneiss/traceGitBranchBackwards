@@ -6,6 +6,7 @@
 # 'git bisect good' so that we can use git bisect and omit all
 # paths that are not part of the desired branch.
 
+
 import re
 import sys
 import subprocess
